@@ -1,0 +1,2 @@
+Q1: A branch is a ____ line of development.
+Q2: git ____ downloads changes without merging them.
